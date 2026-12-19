@@ -67,4 +67,4 @@ Crypwire/
 
 ## License
 
-TBD — choose a license (e.g., MIT or Apache-2.0) before publishing.
+Licensed under the [Apache License, Version 2.0](LICENSE).
