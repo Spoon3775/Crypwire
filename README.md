@@ -1,4 +1,8 @@
-# Crypwire
+<p align="center">
+  <img src="assets/crypwire.svg" alt="Crypwire logo" width="110" />
+</p>
+
+<h1 align="center">Crypwire</h1>
 
 **Crypwire** is a cross-platform, open-source Python CLI tool for creating and verifying **cryptographically signed directory manifests**.
 
